@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#14213D"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2B3B5C" opacity=".6"/></pattern></defs>
+<rect width="1280" height="320" rx="16" fill="url(#g)"/>
+<rect x="780" width="500" height="320" fill="url(#dots)" opacity=".5"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="72" y="118" font-size="20" fill="#5EEAD4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&gt; hello, world — I am</text>
+<text x="72" y="178" font-size="60" font-weight="700" fill="#E6EDF7">Erick</text>
+<text x="72" y="222" font-size="26" fill="#E6EDF7">AI Engineer · Agents, RAG &amp; MCP</text>
+<text x="72" y="262" font-size="18" fill="#8A9BB5">LangGraph · LangChain · FastAPI · Python  —  Curitiba, BR</text>
+<line x1="880" y1="110" x2="1000" y2="70" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="880" y1="110" x2="1000" y2="160" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="1000" y1="70" x2="1120" y2="110" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="1000" y1="160" x2="1120" y2="110" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="1000" y1="160" x2="1000" y2="250" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="1120" y1="110" x2="1180" y2="230" stroke="#2B3B5C" stroke-width="2"/>
+<line x1="1000" y1="250" x2="1180" y2="230" stroke="#2B3B5C" stroke-width="2"/>
+<rect x="842" y="94" width="76" height="32" rx="8" fill="#0B1220" stroke="#5EEAD4" stroke-width="2"/><text x="880" y="115" font-size="13" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace,Menlo,Consolas,monospace">START</text>
+<rect x="962" y="54" width="76" height="32" rx="8" fill="#0B1220" stroke="#2B3B5C" stroke-width="2"/><text x="1000" y="75" font-size="13" text-anchor="middle" fill="#8A9BB5" font-family="ui-monospace,Menlo,Consolas,monospace">plan</text>
+<rect x="962" y="144" width="76" height="32" rx="8" fill="#0B1220" stroke="#2B3B5C" stroke-width="2"/><text x="1000" y="165" font-size="13" text-anchor="middle" fill="#8A9BB5" font-family="ui-monospace,Menlo,Consolas,monospace">tools</text>
+<rect x="1082" y="94" width="76" height="32" rx="8" fill="#0B1220" stroke="#2B3B5C" stroke-width="2"/><text x="1120" y="115" font-size="13" text-anchor="middle" fill="#8A9BB5" font-family="ui-monospace,Menlo,Consolas,monospace">MCP</text>
+<rect x="962" y="234" width="76" height="32" rx="8" fill="#0B1220" stroke="#2B3B5C" stroke-width="2"/><text x="1000" y="255" font-size="13" text-anchor="middle" fill="#8A9BB5" font-family="ui-monospace,Menlo,Consolas,monospace">RAG</text>
+<rect x="1142" y="214" width="76" height="32" rx="8" fill="#0B1220" stroke="#5EEAD4" stroke-width="2"/><text x="1180" y="235" font-size="13" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace,Menlo,Consolas,monospace">END</text>
+</g></svg>
